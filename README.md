@@ -1,5 +1,7 @@
 # APOO-Desafio
 
+> **Evolução do projeto:** o fluxo de propostas e revisão de relatórios foi levado para o módulo **Avaliação** do [**Nebula**](https://github.com/JNeves07/Nebula), a plataforma acadêmica modular em .NET 10. O Nebula reimplementa o domínio do zero; este repositório permanece como registro do experimento original.
+
 Solução em **C# / .NET 10** para a avaliação prática de APOO cujo material original é um ZIP com três imagens (`1questao.png`, `questão 2.png` e `questão 3.png`). As imagens foram extraídas e preservadas integralmente em [`docs/original/`](docs/original/); o ZIP original permanece na raiz do repositório.
 
 O projeto implementa e **executa** os três enunciados com POO: casos de uso (questão 1), diagrama de classes (questão 2) e fluxo de aprovação de relatório (questão 3).
